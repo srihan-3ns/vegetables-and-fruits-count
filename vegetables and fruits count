@@ -1,0 +1,5 @@
+vegetables = ["tomato","potato","cucumber"]
+fruits=["bananna","apple","papayya"]
+x=len(vegetables)
+y=len(fruits)
+print(f"i eat {x} veggies and {y} fruits daily")
